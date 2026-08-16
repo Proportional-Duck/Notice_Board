@@ -1,0 +1,92 @@
+/* =====================================================
+   UniBoard — Emerald Aurora & Mint Design Tokens
+   ===================================================== */
+
+:root {
+  /* Backgrounds */
+  --bg-deep: #040d0c;
+  --bg-surface: #081715;
+  --bg-card: rgba(13, 30, 27, 0.72);
+  --bg-card-hover: rgba(18, 42, 38, 0.9);
+
+  /* Primary Accents */
+  --primary: #10b981; /* Luminescent Emerald */
+  --primary-light: #34d399;
+  --accent: #06b6d4; /* Mint Cyan */
+  --accent-light: #67e8f9;
+
+  /* Urgent / Warning Accents */
+  --rose: #f43f5e; /* Rose Crimson */
+  --amber: #f59e0b; /* Amber */
+
+  /* Text & Icons */
+  --text-primary: #f0fdf4; /* Crisp Glacier White */
+  --text-secondary: #94a3b8; /* Muted Slate */
+  --text-muted: #5e726f;
+
+  /* Borders & Glass */
+  --border: rgba(16, 185, 129, 0.12);
+  --border-hover: rgba(16, 185, 129, 0.4);
+  --glow-primary: rgba(16, 185, 129, 0.35);
+  --glow-accent: rgba(6, 182, 212, 0.35);
+
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Space Grotesk", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --transition-fast: 0.15s ease;
+  --transition-smooth: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Scrollbar ─────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: rgba(16, 185, 129, 0.4); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+/* ── Selection ─────────────────────────── */
+::selection {
+  background: var(--primary);
+  color: #040d0c;
+}
+
+canvas {
+  display: block;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.25;
+}
